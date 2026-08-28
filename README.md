@@ -240,13 +240,13 @@ Through this project, I developed practical experience in:
 
 This project was developed as an individual coursework assignment for:
 
-**DOC334 – Computer Programming**
-**Foundation Certificate in Higher Education**
+**DOC334 – Computer Programming**  
+**Foundation Certificate in Higher Education**  
 **Informatics Institute of Technology (IIT), Sri Lanka**
 
 ## 👩‍💻 Author
 
 **Yahani Chalakshana Dissanayake**
 
-Foundation Certificate in Higher Education
+Foundation Certificate in Higher Education  
 Informatics Institute of Technology (IIT), Sri Lanka
